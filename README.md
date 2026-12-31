@@ -10,15 +10,14 @@ I'm a third-year Electronics and Communication Engineering student at Nitte Meen
 | [Data logger PCB (versions 1 and 2)](https://github.com/SHALOM-MASCARENHAS/formula-student-daq-pcb-v1) | STM32F411 boards with sensor buffers, an I2C multiplexer and an SD card. Version 1 failed on the car, and version 2 fixes several of its problems | Version 2 is tested and will run on the car this season |
 | [Brake System Plausibility Device](https://github.com/SHALOM-MASCARENHAS/formula-student-bspd) | Analog safety circuit that opens the car's shutdown circuit when the driver brakes hard with the throttle open | Tested. Will be mounted on the car |
 | [Brake light driver](https://github.com/SHALOM-MASCARENHAS/formula-student-brake-light) | Comparator and MOSFET board that turns on the brake light using the brake pressure sensor signal | Tested and fitted on the car |
-| SPI slave in Verilog | An 8-bit receiver with a testbench | Tested in simulation |
 
 ## Tools I use
 
 - **Microcontrollers:** STM32F411, ESP32
-- **Languages:** Embedded C, Verilog
+- **Languages:** Embedded C
 - **Firmware:** FreeRTOS, STM32 HAL, FatFs
-- **Protocols:** I2C, SPI
-- **PCB and simulation:** EasyEDA, KiCad (basic), OrCAD PSpice, Icarus Verilog
+- **Protocols:** I2C
+- **PCB and simulation:** EasyEDA, KiCad (basic), OrCAD PSpice
 - **Bench:** Oscilloscope, multimeter, bench power supply
 
 ## Contact
