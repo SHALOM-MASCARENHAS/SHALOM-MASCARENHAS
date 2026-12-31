@@ -7,6 +7,7 @@ I'm a third-year Electronics and Communication Engineering student at Nitte Meen
 | Project | What it is | Tested on |
 |---|---|---|
 | [AR26 data logger](https://github.com/SHALOM-MASCARENHAS/AR26-DAQ-ITER1) | STM32F411 and FreeRTOS logger for brake pressure, wheel speed, IMU, tyre temperature and ride height | The car |
+| Data logger PCB, version 1 | STM32F411 board with sensor buffers, I2C multiplexer and SD card. It taught us to use automotive connectors | The car, where it failed during engine start |
 | Brake System Plausibility Device | Analog safety circuit that cuts the car's shutdown line when brake and throttle overlap | Tested board, not yet mounted on the car |
 | Brake light driver | Comparator and MOSFET board that switches the brake light from the brake pressure sensor | The car |
 | SPI slave in Verilog | 8-bit receiver with a testbench | Simulation |
